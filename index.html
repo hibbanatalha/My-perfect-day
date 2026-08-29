@@ -1,0 +1,200 @@
+<div class="score-box">
+    ⭐ Score: <span id="score">0</span>
+</div>
+
+<div class="sun"></div>
+
+<div class="cloud one">☁️</div>
+<div class="cloud two">☁️</div>
+
+<div class="hero-content">
+
+    <h1>Create Your <span>Perfect Day</span></h1>
+
+    <p>
+        What would your perfect day look like?
+        Choose your favorite moments, make your decisions,
+        and create a day that feels just right.
+    </p>
+
+    <button class="start-btn" onclick="startGame()">
+        ☀️ Start My Perfect Day
+    </button>
+
+</div>
+
+<div class="game-title">
+
+    <h2>Build Your Perfect Day 🌈</h2>
+
+    <p>
+        Choose one activity from each part of your day.
+    </p>
+
+</div>
+
+<div class="progress-container">
+
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+
+</div>
+
+<!-- MORNING -->
+
+<div class="stage active" id="stage1">
+
+    <h3>🌅 How does your morning begin?</h3>
+
+    <div class="choices">
+
+        <button class="choice" onclick="choose(this,10)">
+            <span class="emoji">☕</span>
+            Slow Morning
+            <small>Coffee & peaceful vibes</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,15)">
+            <span class="emoji">🏃</span>
+            Morning Run
+            <small>Energy for the day</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,20)">
+            <span class="emoji">🌄</span>
+            Watch Sunrise
+            <small>Start with something beautiful</small>
+        </button>
+
+    </div>
+
+    <button class="next-btn" onclick="nextStage(1)">
+        Continue →
+    </button>
+
+</div>
+
+<!-- AFTERNOON -->
+
+<div class="stage" id="stage2">
+
+    <h3>☀️ What happens in the afternoon?</h3>
+
+    <div class="choices">
+
+        <button class="choice" onclick="choose(this,20)">
+            <span class="emoji">🏖️</span>
+            Beach Day
+            <small>Sun, waves & relaxation</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,15)">
+            <span class="emoji">🎮</span>
+            Gaming
+            <small>Just have fun</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,25)">
+            <span class="emoji">🗺️</span>
+            Adventure
+            <small>Explore somewhere new</small>
+        </button>
+
+    </div>
+
+    <button class="next-btn" onclick="nextStage(2)">
+        Continue →
+    </button>
+
+</div>
+
+<!-- EVENING -->
+
+<div class="stage" id="stage3">
+
+    <h3>🌇 Choose your evening</h3>
+
+    <div class="choices">
+
+        <button class="choice" onclick="choose(this,20)">
+            <span class="emoji">🍕</span>
+            Dinner With Friends
+            <small>Good food, better company</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,15)">
+            <span class="emoji">🎬</span>
+            Movie Night
+            <small>Relax and enjoy</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,25)">
+            <span class="emoji">🌅</span>
+            Sunset Walk
+            <small>Peaceful evening</small>
+        </button>
+
+    </div>
+
+    <button class="next-btn" onclick="nextStage(3)">
+        Continue →
+    </button>
+
+</div>
+
+<!-- NIGHT -->
+
+<div class="stage" id="stage4">
+
+    <h3>🌙 How does your perfect day end?</h3>
+
+    <div class="choices">
+
+        <button class="choice" onclick="choose(this,15)">
+            <span class="emoji">📖</span>
+            Read a Book
+            <small>Quiet & peaceful</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,20)">
+            <span class="emoji">🎵</span>
+            Listen to Music
+            <small>Your favorite songs</small>
+        </button>
+
+        <button class="choice" onclick="choose(this,30)">
+            <span class="emoji">✨</span>
+            Stargazing
+            <small>Look at the night sky</small>
+        </button>
+
+    </div>
+
+    <button class="next-btn" onclick="finishGame()">
+        ✨ Finish My Day
+    </button>
+
+</div>
+<div class="result-card">
+
+    <div class="result-emoji" id="resultEmoji">
+        🌟
+    </div>
+
+    <h2>Your Perfect Day!</h2>
+
+    <div class="score">
+        <span id="finalScore">0</span>/100
+    </div>
+
+    <p class="message" id="message">
+        You created a beautiful day!
+    </p>
+
+    <button class="restart" onclick="restartGame()">
+        🔄 Create Another Day
+    </button>
+
+</div>
+>
